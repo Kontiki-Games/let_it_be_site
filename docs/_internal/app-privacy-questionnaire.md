@@ -3,7 +3,7 @@
 Internal reference. Not part of the public site (excluded from nav
 and the build via `exclude_docs` in `mkdocs.yml`).
 
-**App: Let It Be (`info.kontiki.let-it-be`)**
+**App: Let It Drop (`info.kontiki.let-it-be`)** — display name "Let It Drop"; bundle id remains the original `info.kontiki.let-it-be` (kept stable to avoid sandbox container migration).
 
 ## Data collection
 
@@ -45,5 +45,5 @@ The store listing will display **Data Not Collected**.
 - No SDKs in the build perform network calls. SDL3, abseil,
   ink-stroke-modeler, nlohmann/json are all local-only.
 - Files written: see `privacy.md` on the public site.
-- Privacy Policy URL: `https://kontiki.info/let_it_be_site/privacy/`
-- Support URL: `https://kontiki.info/let_it_be_site/support/`
+- Privacy Policy URL: `https://kontiki.info/let_it_drop_site/privacy/`
+- Support URL: `https://kontiki.info/let_it_drop_site/support/`

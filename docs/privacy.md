@@ -2,7 +2,7 @@
 
 _Effective date: 2026-06-01_
 
-**Let It Be** ("the app") is published by Kontiki Games. This page
+**Let It Drop** ("the app") is published by Kontiki Games. This page
 describes what data the app does and does not handle. The short
 version is: **the app collects nothing.**
 

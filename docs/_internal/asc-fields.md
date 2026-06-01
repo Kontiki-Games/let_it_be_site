@@ -2,19 +2,24 @@
 
 Internal reference. Excluded from the public site (see `mkdocs.yml`
 `exclude_docs`). Paste-ready copy for the US App Store submission of
-**Let It Be**.
+**Let It Drop**.
+
+The App Store display name is **Let It Drop** (a disambiguator
+chosen because "Let It Be" was already taken on the store). The
+bundle identifier remains the original `info.kontiki.let-it-be` to
+avoid a sandbox-container migration.
 
 ---
 
-## 1. App identity (one-time, per platform)
+## 1. App identity (one-time)
 
 | Field            | Value                                           |
 |------------------|-------------------------------------------------|
-| Platforms        | iOS, macOS                                      |
+| Platforms        | iOS first; macOS added later via Add Platform   |
 | Bundle ID        | `info.kontiki.let-it-be`                        |
-| App name         | `Let It Be`                                     |
+| App name         | `Let It Drop`                                   |
 | Primary language | English (U.S.)                                  |
-| SKU              | `let-it-be-v0-1` (any unique string, never reused) |
+| SKU              | `info.kontiki.let-it-be`                        |
 | User access      | Full Access                                     |
 
 ## 2. Pricing and availability
@@ -44,8 +49,8 @@ A tiny Plinko-style decision helper for the moments you're stuck on a choice. No
 ### Description (4000 char max)
 
 ```
-Let It Be is a small, focused decision tool. When you can't make up
-your mind between a handful of options, drop a ball through a peg
+Let It Drop is a small, focused decision tool. When you can't make
+up your mind between a handful of options, drop a ball through a peg
 field and let physics pick for you.
 
 — What it is —
@@ -65,9 +70,9 @@ options, the ball does the rest.
 • Tap, drop, watch. Done.
 
 — Built for you, not for engagement —
-Let It Be is designed to help you stop deliberating and get on with
-your day. It opens fast, makes one decision, and stays out of the
-way.
+Let It Drop is designed to help you stop deliberating and get on
+with your day. It opens fast, makes one decision, and stays out of
+the way.
 
 We hope it helps.
 ```
@@ -83,19 +88,19 @@ decision,choice,random,picker,plinko,coin flip,yes no,wheel of fortune,roulette,
 ### Support URL (required)
 
 ```
-https://kontiki.info/let_it_be_site/support/
+https://kontiki.info/let_it_drop_site/support/
 ```
 
 ### Marketing URL (optional)
 
 ```
-https://kontiki.info/let_it_be_site/
+https://kontiki.info/let_it_drop_site/
 ```
 
 ### Privacy Policy URL (required)
 
 ```
-https://kontiki.info/let_it_be_site/privacy/
+https://kontiki.info/let_it_drop_site/privacy/
 ```
 
 ### Category
@@ -161,7 +166,7 @@ iOS (per device class — at least one set):
 - 12.9" iPad Pro (3rd gen) — required if you support iPad
 - 11" iPad Pro — required if you support iPad
 
-macOS:
+macOS (only when the macOS platform is added later):
 
 - 16:10 desktop screenshot — at least one, 1280×800 minimum
 

@@ -1,6 +1,6 @@
 # Credits
 
-**Let It Be** is built on the work of the following open-source
+**Let It Drop** is built on the work of the following open-source
 projects and asset contributors.
 
 ## Libraries

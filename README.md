@@ -1,9 +1,9 @@
-# let_it_be_site
+# let_it_drop_site
 
-Public-facing site for **Let It Be** (Plinko-mechanic decision tool, iOS / macOS).
+Public-facing site for **Let It Drop** (Plinko-mechanic decision tool, iOS / macOS).
 
 Static site built with [mkdocs-material](https://squidfunk.github.io/mkdocs-material/). Deployed at
-`https://kontiki.info/let_it_be_site/`.
+`https://kontiki.info/let_it_drop_site/`.
 
 ## Pages
 
@@ -22,7 +22,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 mkdocs serve
-# http://127.0.0.1:8000/let_it_be_site/
+# http://127.0.0.1:8000/let_it_drop_site/
 ```
 
 ## Build

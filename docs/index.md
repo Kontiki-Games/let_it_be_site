@@ -1,4 +1,4 @@
-# Let It Be
+# Let It Drop
 
 A small Plinko-mechanic decision tool for the moments you can't make
 up your mind. Drop a ball, watch it settle, take the answer.
